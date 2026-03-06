@@ -1,0 +1,10 @@
+BATCH_SIZE = 64
+EPOCHS = 5
+LEARNING_RATE = 0.001
+
+# Model
+NUM_CLASSES = 10
+DROPOUT = 0.5
+
+# Data
+DATA_ROOT = "./data"
